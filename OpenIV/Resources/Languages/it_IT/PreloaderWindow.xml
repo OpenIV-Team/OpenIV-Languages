@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Translation>
 	<PreloaderWindow>
 		<WelcomeScreen>
@@ -6,50 +6,50 @@
 			<btnClose Caption='Chiudi'/>
 			<btnEULANext Caption='Continua'/>
 			<btnWebNext Caption='Continua'/>
-			<btnGame Caption='Naviga...' Hint='Seleziona cartella:'/>
+			<btnGame Caption="Sfoglia..." Hint="Seleziona cartella:"/>
 			<btnGameNext Caption='Continua'/>
-			<btnSetPermissions Caption='Imposta permessi'/>
+			<btnSetPermissions Caption='Imposta autorizzazioni'/>
 			<btnWindowsNext Caption='Continua'/>
 			<btnBackupNext Caption='Continua'/>
 			<btnSocialNext Caption='Continua'/>
-			<btnSocialYouTube Caption='$AppName$ su YouTube'/>
+			<btnSocialYouTube Caption='Canale YouTube di $AppName$'/>
 			<btnSocialTwitter Caption='$AppName$ su Twitter'/>
-			<btnSocial_FB Caption='$AppName$ su Facebook'/>
-			<btnSocial_VK Caption='$AppName$ su VK'/>
+			<btnSocial_FB Caption='Pagina Facebook di $AppName$'/>
+			<btnSocial_VK Caption='Pagina VK di $AppName$'/>
 			<!-- Link's -->
 			<LnkWebLangs Caption="Traduci $AppName$ in un'altra lingua"/>
 			<LnkWebEULA Caption='Leggi la licenza qui.'/>
 			<!-- CheckBox's -->
-			<cbAcceptEULA Caption='Ho letto e accettato i termini del contratto di licenza di $AppName$.'/>
+			<cbAcceptEULA Caption='Ho letto e accetto i termini del Contratto di licenza di $AppName$.'/>
 			<!-- Strings -->
 			<StringList SetCount='30'>
 				<Lines>
-					<Item Index='00' Value="$AppName$ Termini d'uso"/>
-					<Item Index='01' Value='Prima di usare $AppName$ devi leggere e accettare i seguenti termini.'/>
+					<Item Index='00' Value="Condizioni d'uso di $AppName$"/>
+					<Item Index='01' Value="Prima di utilizzare $AppName$ è necessario leggere e accettare le seguenti condizioni d'uso."/>
 					<Item Index='02' Value=''/>
 					<Item Index='03' Value=''/>
 					<Item Index='04' Value='Servizio temporaneamente non disponibile.'/>
-					<Item Index='05' Value='Specifica la cartella di $RageGAME$'/>
-					<Item Index='06' Value='Se non si specifica la cartella del gioco, $AppName$ non sarà in grado di aprire i file di $RageGAME_SHORT$ in quanto non avrà abbastanza informazioni per farlo. Specifica la cartella in cui è installato $RageGAME$ sotto.'/>
-					<Item Index='07' Value='Percorso di $RageGAME$:'/>
+					<Item Index='05' Value='Scegli la cartella di $RageGAME$'/>
+					<Item Index='06' Value='Senza specificare la posizione del gioco, $AppName$ non può aprire i file di $RageGAME_SHORT$ poiché non dispone di informazioni sufficienti. Imposta di seguito il percorso corretto di $RageGAME$ installato.'/>
+					<Item Index='07' Value='Posizione di $RageGAME$:'/>
 					<Item Index='08' Value='Errore: Questa cartella non esiste.'/>
-					<Item Index='09' Value='Successo: $AppName$ può funzionare con la directory selezionata.'/>
-					<Item Index='10' Value="Errore: la cartella specificata non contiene il file '$RageEncryptionStorage$' richiesto."/>
-					<Item Index='11' Value='Successo: $RageEncryptionStorage$, versione %s\n$AppName$ può funzionare con questo file'/>
-					<Item Index='12' Value='Backups'/>
-					<Item Index='13' Value='Non dimenticare di salvare le copie originali dei file prima di modificarli.'/>
+					<Item Index='09' Value='Operazione riuscita: $AppName$ può funzionare con questa cartella.'/>
+					<Item Index='10' Value="Errore: Questa cartella non contiene il file '$RageEncryptionStorage$'."/>
+					<Item Index='11' Value='Operazione riuscita: $RageEncryptionStorage$, versione %s\n$AppName$ può funzionare con questo file.'/>
+					<Item Index='12' Value='Backup'/>
+					<Item Index='13' Value='Non dimenticare di effettuare il backup dei file originali prima di modificarli.'/>
 					<Item Index='14' Value='Windows 7'/>
-					<Item Index='15' Value='Per utilizzare al meglio tutte le funzionalità di $AppName$ consigliamo di usarlo su Microsoft® Windows 7™'/>
-					<Item Index='16' Value='Tuo nome:'/>
-					<Item Index='17' Value="Errore: $AppName$ non ha accesso alla directory selezionata.\nPuò impostare le autorizzazioni necessarie o eseguire $AppName$ con diritti di amministratore."/>
-					<Item Index='18' Value='Unisciti alla Community di $AppName$'/>
+					<Item Index='15' Value='$AppName$ funziona al meglio su Microsoft® Windows 7™'/>
+					<Item Index='16' Value='Il tuo nome:'/>
+					<Item Index='17' Value="Errore: $AppName$ non dispone dell'accesso per lavorare con questa cartella.\nPuoi impostare le autorizzazioni necessarie o eseguire $AppName$ con i diritti di amministratore."/>
+					<Item Index='18' Value='Unisciti alla community di $AppName$'/>
 					<Item Index='19' Value='$AppName$ - Conferma'/>
-					<Item Index='20' Value='Il processo di configurazione non è ancora finito.\nVuoi uscire ugualmente?'/>
-					<Item Index='21' Value="Errore: $AppName$ non ha accesso al file '$RageEncryptionStorage$' \nImposta le autorizzazioni necessarie o esegui $AppName$ con diritti di amministratore."/>
-					<Item Index='22' Value="Errore $RageGAME$ è in esecuzione. chiudi il gioco prima di usare $AppName$."/>
-					<Item Index='23' Value="Finito.\nI diritti di accesso sono stati impostati alla tua cartella di gioco."/>
-					<Item Index='24' Value="Impossibile impostare i diritti di accesso."/>
-					<Item Index='25' Value="Errore: la chiave di crittografia non è stata trovata nel file '$RageEncryptionStorage$' "/>
+					<Item Index='20' Value='Il processo di configurazione non è ancora terminato.\nVuoi uscire?'/>
+					<Item Index='21' Value="Errore: $AppName$ non dispone dell'accesso per lavorare con il file '$RageEncryptionStorage$'.\nPuoi impostare le autorizzazioni necessarie o eseguire $AppName$ con i diritti di amministratore."/>
+					<Item Index='22' Value="Errore: $RageGAME$ è in esecuzione. Chiudi il gioco prima di utilizzare $AppName$."/>
+					<Item Index='23' Value="Fatto.\nLe autorizzazioni sono state impostate per la cartella di gioco."/>
+					<Item Index='24' Value="Impossibile impostare le autorizzazioni."/>
+					<Item Index='25' Value="Errore: La chiave di crittografia non è stata trovata nel file '$RageEncryptionStorage$'."/>
 				</Lines>
 			</StringList>
 		</WelcomeScreen>
@@ -58,23 +58,23 @@
 			<btnExit Caption='Esci'/>
 			<btnInstall Caption='Scarica e installa'/>
 			<!-- Label's -->
-			<lbTitle Caption='Aggirona $AppName$'/>
-			<lbText Caption="È disponibile un aggiornamento di $AppName$. Devi installare questo aggiornamento, prima di poter avviare $AppName$."/>
+			<lbTitle Caption='Aggiornamento di $AppName$'/>
+			<lbText Caption='È disponibile un nuovo aggiornamento per $AppName$. Devi installarlo prima di poter avviare $AppName$.'/>
 			<lbStatus Caption='Dimensione download: '/>
 			<cbInstallUpdatesAutomatically Caption='Installa aggiornamenti automaticamente'/>
-			<lbCurrentVersion Caption='Tua Versione:'/>
+			<lbCurrentVersion Caption='La tua versione:'/>
 			<lbNewVersion Caption='Nuova versione:'/>
 			<!-- Strings -->
 			<StringList SetCount='10'>
 				<Lines>
 					<Item Index='0' Value=' Mb'/>
-					<Item Index='1' Value='Preparazione per il download...'/>
-					<Item Index='2' Value='Scaricato: %f di %f Mb'/>
-					<Item Index='3' Value='In aggiornamento...'/>
-					<Item Index='4' Value='Errore di aggiornamento, riprova più tardi..'/>
+					<Item Index='1' Value='Preparazione al download...'/>
+					<Item Index='2' Value='Scaricati: %f di %f Mb'/>
+					<Item Index='3' Value='Aggiornamento in corso...'/>
+					<Item Index='4' Value="Errore di aggiornamento, riprova più tardi."/>
 					<Item Index='5' Value='%d.%d.%d (Build %d; Data %s)'/>
-					<Item Index='6' Value='Questo aggiornamento contiene correzioni di bug e miglioramenti minori.'/>
-					<Item Index='7' Value="Questo aggiornamento contiene nuove funzionalità, correzioni di bug, modifiche all'interfaccia utente e miglioramenti significativi."/>
+					<Item Index='6' Value='Questo aggiornamento contiene correzioni di bug e piccoli miglioramenti.'/>
+					<Item Index='7' Value="Questo aggiornamento contiene nuove funzionalità, correzioni di bug, modifiche all'interfaccia utente e miglioramenti importanti."/>
 					<Item Index='8' Value=''/>
 					<Item Index='9' Value=''/>
 				</Lines>
@@ -87,17 +87,17 @@
 			<!-- Strings -->
 			<StringList SetCount='20'>
 				<Lines>
-					<Item Index='00' Value="Errore Critico"/>
-					<Item Index='01' Value='Hai installato $AppName$ nella stessa cartella con i file di "$RageEncryptionStorage$" e questo è sbagliato \nPer favore installa $AppName$ in una cartella diversa.'/>
-					<Item Index='02' Value='Cambia la cartella di $RageGAME$'/>
-					<Item Index='03' Value="C'è qualcosa che non va, si prega di riselezionare la cartella di $RageGAME$ sotto e riavviare $AppName$."/>
+					<Item Index='00' Value='Errore irreversibile applicazione'/>
+					<Item Index='01' Value='Hai inserito $AppName$ nella stessa cartella del file "$RageEncryptionStorage$", e questo è errato.\nInserisci $AppName$ in una cartella separata.'/>
+					<Item Index='02' Value='Cambia cartella di $RageGAME$'/>
+					<Item Index='03' Value='Qualcosa è andato storto, cambia la cartella di $RageGAME$ qui sotto e riavvia $AppName$.'/>
 					<Item Index='04' Value='Errore: Questa cartella non esiste.'/>
-					<Item Index='05' Value='Successo: $AppName$ può funzionare con la cartella selezionata.'/>
-					<Item Index='06' Value="Errore: La cartella specificata non contiene i file '$RageEncryptionStorage$' necessari."/>
-					<Item Index='07' Value='Successo: $RageEncryptionStorage$, versione %s\n$AppName$ può funzionare con questo file.'/>
-					<Item Index='08' Value='Naviga'/>
-					<Item Index='09' Value="Errore: $AppName$ non ha accesso alla cartella selezionata \nAvvia $AppName$ condiritti di amministratore."/>
-					<Item Index='10' Value="Errore: La chiave di cifratura non è stata trovata nel file '$RageEncryptionStorage$'."/>
+					<Item Index='05' Value='Operazione riuscita: $AppName$ può funzionare con questa cartella.'/>
+					<Item Index='06' Value="Errore: Questa cartella non contiene il file '$RageEncryptionStorage$'."/>
+					<Item Index='07' Value='Operazione riuscita: $RageEncryptionStorage$, versione %s\n$AppName$ può funzionare con questo file.'/>
+					<Item Index='08' Value='Sfoglia'/>
+					<Item Index='09' Value="Errore: $AppName$ non dispone dell'accesso per lavorare con questa cartella.\nEsegui $AppName$ con i diritti di amministratore."/>
+					<Item Index='10' Value="Errore: La chiave di crittografia non è stata trovata nel file '$RageEncryptionStorage$'."/>
 				</Lines>
 			</StringList>
 		</ChangeGameScreen>
