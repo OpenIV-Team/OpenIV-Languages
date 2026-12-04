@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translation>
+
+	<!-- Main window -->
+
+	<MainWindow Caption="$AppName$">
+		<FullScreenClose Hint="Chiudi"/>
+		<btnSwitchMode Caption="Modalità modifica" hint="Attiva/disattiva modalità modifica (F6)" showhint="True"/>
+		<btnCloseArchive hint="Chiudi archivio (Maiusc + Backspace)" showhint="True"/>
+		<!-- String's -->
+		<AeroWindow LinesCount="80">
+			<StringList>
+				<Item Index="0" Value="Nome"/>
+				<Item Index="1" Value="Tipo"/>
+				<Item Index="2" Value="Dimensione"/>
+				<Item Index="3" Value="Attributi"/>
+				<Item Index="4" Value="Compresso"/>
+				<Item Index="5" Value="Modalità modifica"/>
+				<Item Index="6" Value=""/>
+				<Item Index="7" Value=""/>
+				<Item Index="8" Value="%D elementi mostrati"/>
+				<Item Index="9" Value="%D di %D elementi mostrati"/>
+				<Item Index="10" Value=" elementi"/>
+				<Item Index="11" Value=" byte"/>
+				<Item Index="12" Value=" KB"/>
+				<Item Index="13" Value=" MB"/>
+				<Item Index="14" Value="Avanzamento..."/>
+				<Item Index="15" Value="File corrente: "/>
+				<Item Index="16" Value="Sconosciuto"/>
+				<Item Index="17" Value="Nessun archivio aperto"/>
+				<Item Index="18" Value="Crittografato"/>
+				<Item Index="19" Value="Caricamento archivio..."/>
+				<Item Index="20" Value="Risorsa [Versione: %D]"/>
+				<Item Index="21" Value="[Modalità modifica]"/>
+				<Item Index="22" Value="[Modalità sola lettura]"/>
+				<Item Index="23" Value="LANG: FREE STRING (23)"/>
+				<Item Index="24" Value="Stai per attivare la modalità modifica, tutte le modifiche verranno salvate automaticamente."/>
+				<Item Index="25" Value="LANG: FREE STRING (25)"/>
+				<Item Index="26" Value="LANG: FREE STRING (26)"/>
+				<Item Index="27" Value="Tag"/>
+				<Item Index="28" Value="Aggiungi tag"/>
+				<Item Index="29" Value="Nuovo tag:"/>
+				<Item Index="30" Value="Nessun elemento selezionato"/>
+				<Item Index="31" Value="Selezionati: %D"/>
+				<Item Index="32" Value="Modalità schermo intero (F11)"/>
+				<Item Index="33" Value="Modalità finestra (F11)"/>
+				<Item Index="34" Value="Seleziona un file per l'anteprima."/>
+				<Item Index="35" Value="Nessun dato di anteprima."/>
+				<Item Index="36" Value="Versione: %S"/>
+				<Item Index="37" Value="Esci da $AppName$"/>
+				<Item Index="38" Value="Opzioni di $AppName$"/>
+				<Item Index="39" Value="Chiudi file"/>
+				<Item Index="40" Value="Fissa"/>
+				<Item Index="41" Value="Rimuovi dall'elenco"/>
+				<Item Index="42" Value="File recenti"/>
+				<Item Index="43" Value="L'applicazione esterna è in esecuzione..."/>
+				<Item Index="44" Value="Conferma delle modifiche al file"/>
+				<Item Index="45" Value="Il file «%S» è stato modificato. Aggiornare le modifiche nell'archivio?"/>
+				<Item Index="46" Value="Posizione"/>
+				<Item Index="47" Value="build"/>
+				<Item Index="48" Value="Questo archivio è vuoto."/>
+				<Item Index="49" Value="Questa cartella è vuota."/>
+				<Item Index="50" Value="Nessun elemento corrisponde alla ricerca."/>
+				<Item Index="51" Value="Apri cartella in Esplora risorse"/>
+				<Item Index="52" Value="Trova in Esplora risorse"/>
+				<Item Index="53" Value="Apri percorso file"/>
+				<Item Index="54" Value="$AppName$ - Apri percorso"/>
+				<Item Index="55" Value="$AppName$ non riesce ad aprire il percorso di questo archivio."/>
+				<Item Index="56" Value="Canale YouTube"/>
+				<Item Index="57" Value="Video tutorial"/>
+				<Item Index="58" Value="Piccolissimi (0 - 10 KB)"/>
+				<Item Index="59" Value="Piccoli (10 - 100 KB)"/>
+				<Item Index="60" Value="Medi (100 KB - 1 MB)"/>
+				<Item Index="61" Value="Grandi (1 - 16 MB)"/>
+				<Item Index="62" Value="Enormi (16 - 128 MB)"/>
+				<Item Index="63" Value="Giganteschi (&gt; 128 MB)"/>
+				<Item Index="64" Value="Cartelle"/>
+				<Item Index="65" Value="Filtra %s"/>
+				<Item Index="66" Value="$AppName$ - Notifica"/>
+				<Item Index="67" Value="Puoi attivare questa notifica nelle opzioni."/>
+				<Item Index="68" Value="Copia in corso..."/>
+				<Item Index="69" Value="$AppName$ - Conferma"/>
+				<Item Index="70" Value='Tutte le modifiche apportate nell&apos;archivio "$ModsFolderPath$update\update.rpf" andranno perse.\nVuoi continuare?'/>
+				<Item Index="71" Value='Cerca "%s" in tutti gli archivi'/>
+				<Item Index="72" Value="Vuoi davvero uscire da $AppName$?"/>
+			</StringList>
+            
+            <StringDictionary>
+                <!-- Notification: Admin mode -->
+                <Item Key="ADMIN_MODE_TITLE" Value="Modalità amministratore"/>
+                <Item Key="ADMIN_MODE_TEXT" Value="$AppName$ è in esecuzione con i privilegi di amministratore. Alcune funzionalità come il trascinamento da Esplora file di Windows potrebbero non funzionare. Di solito, non è necessario eseguire $AppName$ con i privilegi di amministratore."/>
+                <Item Key="ADMIN_MODE_ACTION" Value="Cosa posso fare?"/>
+
+                <!-- Notification: "mods" folder V1 -->
+                <Item Key="MODS_FOLDER_V1_TITLE" Value="Installa plugin per $RageGAME_SHORT$"/>
+                <Item Key="MODS_FOLDER_V1_TEXT" Value="Devi installare ASI Loader e il plugin $ModsFolderAsi$ per $RageGAME_SHORT$, altrimenti il gioco non caricherà gli archivi RPF modificati.\nL'uso di modifiche in $RageGAME_MP$ non è supportato e può comportare il ban dai contenuti online."/>
+                <Item Key="MODS_FOLDER_V1_ACTION" Value="Gestore ASI"/>
+
+                <!-- Notification: "mods" folder V1 - editing -->
+                <Item Key="MODS_FOLDER_V1_EDITING_TITLE" Value='La cartella $ModsFolder$'/>
+                <Item Key="MODS_FOLDER_V1_EDITING_TEXT" Value="L'archivio che stai modificando attualmente non si trova nella cartella $ModsFolder$."/>
+                <Item Key="MODS_FOLDER_V1_EDITING_SETTIGINS" Value='Le funzionalità di modifica sono state disabilitate per questo archivio.\nVai alla cartella $ModsFolder$ oppure consenti la modifica nelle impostazioni.'/>
+                <Item Key="COPY_TO_MODS_FOLDER" Value='Copia nella cartella $ModsFolder$'/>
+                <Item Key="SHOW_IN_MODS_FOLDER" Value='Mostra nella cartella $ModsFolder$'/>
+                <Item Key="CHANGE_MODS_FOLDER_V1_SETTINGS" Value="Modifica impostazioni cartella $ModsFolder$"/>
+
+                <!-- Notification: "mods" folder V1 - update.rpf -->
+                <Item Key="MODS_FOLDER_V1_UPDATE_RPF_TITLE" Value='Aggiornamento titolo $RageGAME$'/>
+                <Item Key="MODS_FOLDER_V1_UPDATE_RPF_TEXT" Value='Hai una versione obsoleta di update.rpf nella cartella $ModsFolder$. Devi copiare la nuova versione di "update.rpf" nella cartella $ModsFolder$, altrimenti il gioco potrebbe bloccarsi.'/>
+                <Item Key="MODS_FOLDER_V1_UPDATE_RPF_ACTION" Value='Copia nuova versione nella cartella $ModsFolder$'/>
+            </StringDictionary>
+        </AeroWindow>
+        <!-- Filter -->
+		<SearchBox BannerText="Filtro"/>
+		<taskClearSearchFilter Caption='Cancella filtro di ricerca'/>
+    </MainWindow>
+
+	<ActionsModule>
+		<!-- Main Menu -->
+		<mmFile Caption="File"/>
+		<mmEdit Caption="Modifica"/>
+		<mmNew Caption="Nuovo"/>
+		<mmView Caption="Visualizza"/>
+		<mmFavorites Caption="Preferiti"/>
+		<mmTools Caption="Strumenti"/>
+		<mmHelp Caption="Aiuto"/>
+		<!-- Main Menu : File -->
+		<mmRecentArchives Caption="Archivi recenti"/>
+		<!-- Main Menu : Edit -->
+		<mmFilter Caption="Filtro"/>
+		<!-- Main Menu : View -->
+		<mmLayout Caption="Layout"/>
+		<mmSortBy Caption="Ordina per"/>
+		<mmGroupBy Caption="Raggruppa per"/>
+		<mmGoto Caption="Vai a"/>
+		<!-- Main Menu : View -->
+		<mmvIcon Caption="Icona"/>
+		<mmvSmallIcon Caption="Icona piccola"/>
+		<mmvList Caption="Elenco"/>
+		<mmvDetails Caption="Dettagli"/>
+		<mmvTile Caption="Riquadri"/>
+		<!-- Main Menu : Help -->
+		<!-- Path menu -->
+		<PMenu0 Caption="Copia indirizzo (percorso)"/>
+		<!-- File Action's -->
+		<actCreateArchive Caption="Crea archivio..." Hint="Crea nuovo archivio"/>
+		<actOpenGameFolder Caption="Apri cartella di gioco" Hint="Apri cartella di gioco"/>
+		<actOpenArchive Caption="Apri archivio..." Hint="Apri archivio esistente"/>
+		<actOpenFolder Caption="Apri cartella..." Hint="Apri cartella esistente"/>
+		<actOpenArchiveProperties Caption="Proprietà archivio" Hint=""/>
+		<actDefragmentation Caption="Deframmentazione" Hint="Deframmentazione archivio"/>
+		<actEditMode Caption="Modalità modifica" Hint=""/>
+		<actReadMode Caption="Modalità sola lettura" Hint=""/>
+		<actCloseAllArchives Caption="Chiudi tutti gli archivi" Hint="Chiudi tutti gli archivi aperti"/>
+		<actCloseAllFolders Caption="Chiudi tutte le cartelle" Hint="Chiudi tutte le cartelle aperte"/>
+		<actCloseArchive Caption="Chiudi archivio" Hint="Chiudi archivio corrente"/>
+		<actExit Caption="Esci" Hint="Esci"/>
+		<!-- Edit Action's -->
+		<actOpen Caption="Apri" Hint="Apri elemento selezionato"/>
+		<actEditFile Caption="Modifica" Hint="Modifica file selezionato"/>
+		<actViewAsHex Caption="Visualizza in esadecimale..." Hint="Visualizza in esadecimale"/>
+		<actViewAsText Caption="Visualizza come testo..." Hint="Visualizza come testo"/>
+		<actCopyName Caption="Copia nome" Hint="Copia nome del file selezionato"/>
+		<actCopyPath Caption="Copia percorso" Hint="Copia percorso completo del file selezionato"/>
+		<actExtract Caption="Estrai..." Hint="Estrai file"/>
+		<actSaveContent Caption="Salva contenuto/Esporta" Hint="Salva contenuto file/Esporta"/>
+		<actSaveRawContent Caption="Salva contenuto grezzo" Hint="Esporta dati grezzi del file"/>
+		<actRename Caption="Rinomina" Hint="Rinomina file"/>
+		<actAdd Caption="Aggiungi" Hint="Aggiungi nuovo file"/>
+		<actReplace Caption="Sostituisci" Hint="Sostituisci file corrente"/>
+		<actRemove Caption="Elimina" Hint="Elimina file corrente"/>
+		<actExtractAll Caption="Estrai tutto..." Hint="Estrai tutti i file"/>
+		<actCopyFileList Caption="Copia elenco file" Hint=""/>
+		<actSelectAll Caption="Seleziona tutto" Hint=""/>
+		<actResourceObjectExplorer Caption="Esplora risorse" Hint=""/>
+		<actShowInWindowsExplorer Caption="Mostra in Esplora risorse" Hint=""/>
+		<actItemAddToFavorites Caption="Aggiungi ai preferiti..." Hint=""/>
+		<actCopyToModsFolder Caption='Copia nella cartella $ModsFolder$' Hint=""/>
+		<actShowInModsFolder Caption='Mostra nella cartella $ModsFolder$' Hint=""/>
+		<!-- New menu -->
+		<actMultipleImport Caption="Importa openFormats" Hint="Importazione multipla"/>
+		<actNewFolder Caption="Cartella" Hint="Crea nuova cartella"/>
+		<!-- View Action's -->
+		<actDirectoryTree Caption="Albero delle directory" Hint="Mostra o nascondi albero delle directory"/>
+		<actToolBar Caption="Barra degli strumenti" Hint="Mostra o nascondi barra degli strumenti"/>
+		<actSearchBar Caption="Barra di ricerca e indirizzo" Hint="Mostra o nascondi barra di ricerca e indirizzo"/>
+		<actStatusBar Caption="Barra di stato" Hint="Barra di stato"/>
+		<actLivePreView Caption="Riquadro di anteprima" Hint="Riquadro di anteprima"/>
+		<actMainMenuBar Caption="Barra dei menu" Hint="Barra dei menu"/>
+		<!-- Help Action's -->
+		<actHelpVerifyGame Caption="Come verificare e ripristinare i file di gioco..." Hint=""/>
+		<actSocialMedia Caption="Unisciti alla community di $AppName$" Hint=""/>
+		<actForums Caption="Partecipa alla discussione su $AppName$" Hint=""/>
+		<actSupportDonate Caption="Supporta $AppName$" Hint=""/>
+		<actGoToWeb Caption="Vai al sito web..." Hint=""/>
+		<actSendFeedback Caption="Invia feedback" Hint=""/>
+		<actReportBug Caption="Segnala un bug" Hint=""/>
+		<actWin7ReportTool Caption="Registra i passaggi per riprodurre un problema" Hint=""/>
+		<actAbout Caption="Info..." Hint="Informazioni su $AppName$"/>
+		<!-- Groups Action's -->
+		<actCollapseAll Caption="Comprimi tutti i gruppi" Hint=""/>
+		<actExpandAll Caption="Espandi tutti i gruppi" Hint=""/>
+		<actCollapseGroup Caption="Comprimi gruppo" Hint=""/>
+		<actExpandGroup Caption="Espandi gruppo" Hint=""/>
+		<!-- Tools Action's -->
+		<actConfig Caption="Opzioni..." Hint="Opzioni"/>
+		<!-- GoTo Action's -->
+		<actGoBack Caption="Indietro" Hint=""/>
+		<actGoForward Caption="Avanti" Hint=""/>
+		<actGoUP Caption="Livello superiore" Hint=""/>
+		<!-- Favorites -->
+		<actAddToFavorites Caption="Aggiungi ai preferiti..." Hint=""/>
+		<actOrganizeFavorites Caption="Organizza preferiti..." Hint=""/>
+		<!-- Filter -->
+		<actFilterByName Caption="Filtra per nome" Hint=""/>
+		<actFilterByType Caption="Filtra per tipo" Hint=""/>
+		<actFilterOnlyThis Caption="Mostra solo questo" Hint=""/>
+		<!-- Tree -->
+		<actTreeCopyName Caption="Copia nome" Hint=""/>
+		<actTreeCopyPath Caption="Copia percorso" Hint=""/>
+		<actTreeShowInWindowsExplorer Caption="Mostra in Esplora risorse" Hint=""/>
+		<actTreeCloseArchive Caption="Chiudi archivio" Hint=""/>
+		<actTreeCopyToModsFolder Caption='Copia nella cartella $ModsFolder$' Hint=""/>
+		<actTreeShowInModsFolder Caption='Mostra nella cartella $ModsFolder$' Hint=""/>
+		<actTreeCollapseThis Caption='Comprimi questo' Hint=""/>
+		<actTreeCollapseAll Caption='Comprimi tutto' Hint=""/>
+		<!-- Strings -->
+		<Strings SetCount="100">
+			<Lines>
+				<Item Index="00" Value="Cartella di destinazione:"/>
+				<Item Index="01" Value="Anteprima"/>
+				<Item Index="02" Value="nessun file aperto"/>
+				<Item Index="03" Value="(Nessuno)"/>
+				<Item Index="04" Value="Scegli il tipo di un nuovo archivio:"/>
+				<Item Index="05" Value="Lineare"/>
+				<Item Index="06" Value="Gerarchico"/>
+				<Item Index="07" Value="senza nomi"/>
+				<Item Index="08" Value="Aggiungi tag"/>
+				<Item Index="09" Value="Elimina"/>
+				<Item Index="10" Value="tutti i tag"/>
+				<Item Index="11" Value="$AppName$ - Rinomina file"/>
+				<Item Index="12" Value="Nuovo nome:"/>
+				<Item Index="13" Value="Creazione nuova cartella"/>
+				<Item Index="14" Value="Nuova cartella:"/>
+				<Item Index="15" Value="$RageGAME_SHORT$ non trovato.\nImposta il percorso corretto di $RageGAME_SHORT$ nelle opzioni di $AppName$."/>
+				<Item Index="16" Value="$AppName$ - Conferma ricostruzione archivio"/>
+				<Item Index="17" Value="Sei sicuro di voler ricostruire l'archivio «%S»?\n Questa operazione potrebbe richiedere diversi minuti."/>
+				<Item Index="18" Value="Apri contenuto"/>
+				<Item Index="19" Value="Creazione nuovo %S"/>
+				<Item Index="20" Value="Inserisci nome:"/>
+				<Item Index="21" Value="$AppName$ - Funzionalità non implementata"/>
+				<Item Index="22" Value="Stai provando a usare la seguente funzionalità: %S\nNell'attuale versione di $AppName$ non è ancora implementata. Controlla nella prossima versione."/>
+				<Item Index="23" Value="$AppName$ - ricostruisci archivio"/>
+				<Item Index="24" Value="Non puoi ricostruire un archivio vuoto."/>
+				<Item Index="25" Value="Esiste già un file con questo nome, scegli un altro nome."/>
+				<Item Index="26" Value="$AppName$ - aggiungi nuovo tag"/>
+				<Item Index="27" Value="Digita nuovo tag:"/>
+				<Item Index="28" Value="Esporta in %S"/>
+				<Item Index="29" Value="Il file è crittografato, installa una versione non crittografata del gioco."/>
+				<Item Index="30" Value="$AppName$ - file inesistente"/>
+				<Item Index="31" Value="Errore apertura file: %S\nIl file non esiste."/>
+				<Item Index="32" Value="Versione: %D"/>
+				<Item Index="33" Value="$AppName$ non è ancora in grado di creare archivi per $RageGAME_SHORT$.\nRiprova più tardi."/>
+				<Item Index="34" Value="Apri file in"/>
+				<Item Index="35" Value="%s in %s"/>
+				<Item Index="36" Value="%s - Risultati ricerca in %s"/>
+				<Item Index="37" Value="%s - Risultati ricerca in %s (%s)"/>
+				<Item Index="38" Value="Filtro"/>
+				<Item Index="39" Value="$AppName$ - Errore"/>
+				<Item Index="40" Value="Impossibile estrarre i file."/>
+				<Item Index="41" Value="Impossibile aggiungere i file."/>
+				<Item Index="42" Value="Impossibile creare la cartella."/>
+				<Item Index="43" Value="Impossibile eliminare i file."/>
+				<Item Index="44" Value="Impossibile sostituire il file."/>
+				<Item Index="45" Value="Impossibile creare il nuovo file."/>
+				<Item Index="46" Value="Caratteri non validi nel nome."/>
+				<Item Index="47" Value="Specifica un nome diverso."/>
+				<Item Index="48" Value="Esiste già un elemento con lo stesso nome della cartella specificata."/>
+				<Item Index="49" Value="Seleziona cartella"/>
+				<Item Index="50" Value="Elimina file"/>
+				<Item Index="51" Value="Sei sicuro di voler eliminare definitivamente questo file?"/>
+				<Item Index="52" Value="Elimina cartella"/>
+				<Item Index="53" Value="Sei sicuro di voler eliminare definitivamente questa cartella?"/>
+				<Item Index="54" Value="Elimina più elementi"/>
+				<Item Index="55" Value="Sei sicuro di voler eliminare definitivamente questi %d elementi?"/>
+				<Item Index="56" Value="Crescente"/>
+				<Item Index="57" Value="Decrescente"/>
+			</Lines>
+		
+            <Dictionary>
+            </Dictionary>
+        </Strings>
+	</ActionsModule>
+
+	<EditModeHelpWindow Caption="Modalità modifica - $AppName$">
+		<!-- Label's -->
+		<lbTitle Caption="Modalità modifica"/>
+		<lbText Caption="Per aggiungere o modificare file, passa alla modalità modifica.\nPuoi impostare la modalità modifica come predefinita nella configurazione di $AppName$."/>
+		<lbInfo Caption='Il pulsante "Modalità modifica" consente di attivare la modalità modifica'/>
+		<!-- Button's -->
+		<btnClose Caption="Chiudi"/>
+		<cbDoNotShow Caption="Non mostrare più questo messaggio"/>
+	</EditModeHelpWindow>
+
+	<AdminModeWindow Caption="Amministratore - $AppName$">
+		<lbText Caption="Non c'è un vero motivo per eseguire $AppName$ come Amministratore. $AppName$ non richiede alcun privilegio di Amministratore per funzionare correttamente. Al contrario, quando esegui $AppName$ come Amministratore alcune funzionalità come il trascinamento da Esplora file di Windows potrebbero non funzionare. Molto probabilmente hai eseguito $AppName$ come Amministratore perché il gioco è installato in una cartella di sistema (es. C:\Program Files\...) e un account utente normale non dispone delle autorizzazioni di scrittura per questa cartella.\n\nPuoi impostare tutte le autorizzazioni necessarie per la cartella di gioco utilizzando questo strumento e quindi riavviare $AppName$ senza diritti di Amministratore."/>
+		<btnSetPermissions Caption="Imposta autorizzazioni"/>
+		<btnClose Caption="Chiudi"/>
+		<AeroWindow LinesCount="5">
+			<StringList>
+				<Item Index="0" Value="Errore - $AppName$"/>
+				<Item Index="1" Value="Fatto.\nLe autorizzazioni sono state impostate per la cartella di gioco."/>
+				<Item Index="2" Value="Impossibile impostare le autorizzazioni.\nCodice restituito: "/>
+				<Item Index="3" Value="La cartella di gioco non esiste."/>
+				<Item Index="3" Value="Lo strumento Imposta autorizzazioni non esiste. Reinstalla $AppName$."/>
+			</StringList>
+		</AeroWindow>
+	</AdminModeWindow>
+
+	<!-- Configuration -->
+
+	<ConfigWindow Caption="$AppName$ - Opzioni">
+		<!-- Languages -->
+		<tabLang Caption="Lingue"/>
+		<lbLang Caption="Seleziona la lingua dell'interfaccia"/>
+		<LnkWebLangs Caption="Traduci $AppName$ in un'altra lingua"/>
+		<!-- Game -->
+		<tabGame Caption="Gioco"/>
+		<gbGamePath Caption="Directory di $RageGAME_SHORT$"/>
+		<lbCurrentGamePath Caption="Directory corrente:"/>
+		<tbChangeGame Caption="Cambia directory"/>
+		<ttRageExe Caption="$RageEncryptionStorage$ deve trovarsi in questa directory affinché $AppName$ funzioni"/>
+		<!-- General -->
+		<tabMain Caption="Generale"/>
+		<cbShowSelectGameDialog Caption='Mostra finestra "Seleziona gioco e piattaforma" all&apos;avvio'/>
+		<lbDefaultGame Caption="Gioco predefinito"/>
+		<lbWorkMode Caption="Modalità di lavoro predefinita"/>
+		<WorkMode>
+			<Items>
+				<Item Index="0" Value="Modifica"/>
+				<Item Index="1" Value="Sola lettura"/>
+			</Items>
+		</WorkMode>
+		<lbDefTextureFormatGlb Caption="Formato file texture predefinito"/>
+		<cbAlwaysOpenArchiveAfterRebuild Caption="Apri sempre l'archivio dopo la ricostruzione"/>
+		<cbMinimizeAtStartGame Caption="Riduci a icona $AppName$ all'avvio del gioco"/>
+		<cbInstallUpdatesAutomatically Caption="Installa aggiornamenti automaticamente"/>
+		<cbDisplayDeleteConfirmationDialog Caption="Mostra finestra di conferma eliminazione"/>
+		<cbUseRecycleBinInsteadDeleteInContentArchives Caption="Per i file reali usa il cestino invece dell'eliminazione"/>
+		<cbCloseArchivesAtStartGame Caption="Chiudi tutti gli archivi aperti all'avvio del gioco"/>
+		<cbClearSearchFilterAfterOpeningArchive Caption='Cancella filtro di ricerca dopo aver aperto un archivio'/>
+		<cbUseAlternativeWayOfAddingFolders Caption='Usa il metodo alternativo (vecchio) per aggiungere cartelle dopo il trascinamento'/>
+		<tbFileAssociation Caption="Cambia associazione file"/>
+		<cbDisplayExitConfirmationDialog Caption="Mostra finestra di conferma all'uscita"/>
+		<cbStartWithLocationFromLastSession Caption="Avvia $AppName$ nella posizione dell'ultima sessione"/>
+		<cbAlwaysOnExtendedContextMenu Caption="Apri sempre il menu contestuale esteso per gli elementi nella finestra principale"/>
+		<!-- "mods" folder -->
+		<tabModsFolder Caption="Cartella $ModsFolder$"/>
+		<lbModsFolderText Caption="In questa pagina puoi modificare le impostazioni relative alla cartella $ModsFolder$."/>
+		<lbModsFolderNote1 Caption="Le impostazioni seguenti non sono accessibili perché $ModsFolderAsi$ non è installato."/>
+		<cbShowNotificationWhileEditingArchiveNotInMods Caption='Mostra notifica durante la modifica di un archivio fuori dalla cartella $ModsFolder$'/>
+		<cbAllowEditModeOnlyInModsFolder Caption='Consenti la modalità modifica solo per gli archivi nella cartella $ModsFolder$'/>
+		<!-- Tools -->
+		<tabViewers Caption="Strumenti"/>
+		<lbChooseTheme Caption="Scegli un tema"/>
+		<cbAppTheme>
+			<Items>
+				<Item Index="0" Value="Chiaro"/>
+				<Item Index="1" Value="Scuro"/>
+			</Items>
+		</cbAppTheme>
+		<lbRenderBackgroundColor Caption="Colore sfondo rendering"/>
+		<cbRenderBackgroundColor>
+			<Items>
+				<Item Index="0" Value="Predefinito"/>
+				<Item Index="1" Value="Colore personalizzato"/>
+			</Items>
+		</cbRenderBackgroundColor>
+		<lbCameraControl Caption="Schema controllo telecamera"/>
+		<cbRenderAntialiasing Caption="Abilita AntiAliasing"/>
+		<lbChooseEditorTheme Caption="Scegli schema colori per l'editor di testo"/>
+		<lbMultichannelAudioPlayback Caption="Riproduzione audio multicanale"/>
+		<cbMultichannelAudioPlayback>
+			<Items>
+				<Item Index="0" Value="Riproduci audio multicanale in modalità mono"/>
+				<Item Index="1" Value="Riproduci audio multicanale in modalità stereo"/>
+				<Item Index="2" Value="Riproduci audio multicanale in modalità multicanale"/>
+			</Items>
+		</cbMultichannelAudioPlayback>
+		<lbMultichannelNote Caption="Nota: assicurati che il tuo sistema sia in grado di riprodurre l'audio surround, altrimenti non sentirai la maggior parte del contenuto audio."/>
+		<cbPackageInstallerShowConfirmInstallDialog Caption="Mostra finestra di conferma installazione nell'Installatore pacchetti"/>
+		<!-- openFormats -->
+		<tabFormats Caption="openFormats"/>
+		<lbDefTextureFormat Caption="Formato file texture predefinito"/>
+		<cbNotExportTextureToFolder Caption="Non inserire le texture in una cartella separata durante l'esportazione OTD"/>
+		<gbModels Caption="Importazione modelli (ODR/ODD/OFT)"/>
+		<cbProtectModels Caption="Abilita opzione mesh protetta per impostazione predefinita (impedisci esportazione futura)"/>
+		<btnSaveShaderInformation Caption="Salva informazioni shader openFormats"/>
+		<!-- Misc + old -->
+		<btnClose Caption="Chiudi"/>
+		<actAppAdd Caption="Aggiungi"/>
+		<actAppEdit Caption="Modifica"/>
+		<actAppDel Caption="Elimina"/>
+		<LnkWebApps Caption="Scarica altri strumenti per $RageGAME_SHORT$"/>
+		<!-- String's -->
+		<AeroWindow LinesCount="10">
+			<StringList>
+				<Item Index="0" Value="Seleziona cartella:"/>
+				<Item Index="1" Value="Lingue aggiornate"/>
+				<Item Index="2" Value="$AppName$ - Avviso"/>
+				<Item Index="3" Value="Devi riavviare $AppName$ per applicare le modifiche."/>
+				<Item Index="4" Value="Lingue obsolete"/>
+			</StringList>
+		</AeroWindow>
+	</ConfigWindow>
+
+	<ConfigAssociationWindow Caption="$AppName$ - Associazione">
+		<lbTitle Caption="Associa un tipo di file a $AppName$"/>
+		<FileTypes>
+			<Columns>
+				<Item Index="0" Caption=""/>
+				<Item Index="1" Caption="Tipo"/>
+				<Item Index="2" Caption="Descrizione"/>
+				<Item Index="3" Caption="Giochi supportati"/>
+			</Columns>
+			<Groups>
+				<Item Index="0" Header="Pacchetti"/>
+				<Item Index="1" Header="Archivi"/>
+				<Item Index="2" Header="Risorse"/>
+			</Groups>
+		</FileTypes>
+		<btnApply Caption="Applica"/>
+		<btnCancel Caption="Annulla"/>
+		<AeroWindow LinesCount="0">
+			<StringList>
+				<Item Index="0" Value=""/>
+			</StringList>
+		</AeroWindow>
+	</ConfigAssociationWindow>
+
+	<!-- EULA Window -->
+
+	<EULAWindow Caption="Contratto di licenza con l'utente finale - $AppName$">
+		<btnClose Caption="Chiudi"/>
+	</EULAWindow>
+</Translation>

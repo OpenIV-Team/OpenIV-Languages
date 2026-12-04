@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translation>
+
+	<!-- Favorites -->
+
+	<AddToFavoritesWindow Caption='Aggiungi ai preferiti'>
+		<Label1 Caption='Nome:'/>
+		<Label2 Caption='Crea in:'/>
+
+		<btnAdd Caption='Aggiungi'/>
+		<btnCancel Caption='Annulla'/>
+		<btnNewFolder Caption='Nuova cartella'/>
+
+		<AeroWindow LinesCount='3'>
+			<StringList>
+				<Item Index='0' Value='Preferiti'/>
+				<Item Index='1' Value='Crea una cartella'/>
+				<Item Index='2' Value='Nome cartella: '/>
+			</StringList>
+		</AeroWindow>
+	</AddToFavoritesWindow>
+
+	<OrganizeFavoritesWindow Caption='Organizza preferiti - $AppName$'>
+		<btnSave Caption='Salva'/>
+		<btnCancel Caption='Annulla'/>
+		<btnNewFolder Caption='Nuova cartella'/>
+		<btnRename Caption='Rinomina'/>
+		<btnRemove Caption='Rimuovi'/>
+		<btnClear Caption='Rimuovi tutto'/>
+
+		<Label1 Caption='Usa il trascinamento per organizzare i tuoi preferiti.'/>
+
+		<AeroWindow LinesCount='3'>
+			<StringList>
+				<Item Index='0' Value='Preferiti'/>
+				<Item Index='1' Value='Crea una cartella'/>
+				<Item Index='2' Value='Nome cartella: '/>
+			</StringList>
+		</AeroWindow>
+	</OrganizeFavoritesWindow>
+
+	<!-- Archive Defragmenter -->
+
+	<DefragmenterWindow Caption='Deframmentazione archivio - $AppName$'>
+		<!-- Labels -->
+		<lbDescription Caption="La deframmentazione archivio consolida i file all'interno dell'archivio per ridurne le dimensioni sul disco rigido del computer."/>
+		<lbNoteSave Caption='Tutte le tue modifiche sono già salvate, non è necessario utilizzare la deframmentazione dopo ogni modifica.'/>
+		<lbNoteRevert Caption="La funzione di deframmentazione non annullerà alcuna modifica apportata agli archivi."/>
+		<!-- Actions -->
+		<actClose Caption='Chiudi'/>
+		<actRebuild Caption='Deframmenta'/>
+		<actAddFile Caption='Aggiungi file'/>
+		<actAddFolder Caption='Aggiungi cartella'/>
+		<actRemoveFile Caption='Rimuovi file'/>
+		<actClear Caption='Svuota elenco'/>
+		<!-- Columns -->
+		<lvFiles>
+			<Columns>
+				<Item Index='0' Caption=''/>
+				<Item Index='1' Caption='Nome'/>
+				<Item Index='2' Caption='Posizione'/>
+				<Item Index='3' Caption='Tipo'/>
+			</Columns>
+		</lvFiles>
+		<!-- Messages -->
+		<AeroWindow LinesCount='4'>
+			<StringList>
+				<Item Index='0' Value='Operazione completata.'/>
+				<Item Index='1' Value='Deframmentazione archivio - $AppName$'/>
+				<Item Index='2' Value="Aprire l'archivio ricostruito?"/>
+				<Item Index='3' Value='Alcuni file non sono stati elaborati.'/>
+			</StringList>
+		</AeroWindow>
+	</DefragmenterWindow>
+
+	<!-- Archive properties -->
+
+	<ArchivePropertiesWindow Caption='Informazioni archivio'>
+		<!-- Button's -->
+		<btnClose Caption='Chiudi'/>
+		<!-- Label's -->
+		<lbType Caption='Tipo:'/>
+		<lbVersion Caption='Versione:'/>
+		<lbCount Caption='Numero elementi:'/>
+
+		<lbCGame Caption='Gioco corrente:'/>
+		<lbCPlatform Caption='Piattaforma corrente:'/>
+
+		<lbCodeModule Caption='Modulo:'/>
+		<lbCMVersion Caption='Versione modulo:'/>
+	</ArchivePropertiesWindow>
+
+	<!-- openFormats -->
+
+	<openFormatsImportWindow Caption='Importa openFormats - $AppName$'>
+		<!-- Label's -->
+		<lbOfFileName Caption='Importa file:'/>
+		<lbOfFiles Caption='Importa file:'/>
+		<lbNewFileName Caption='Nuovo nome file:'/>
+		<!-- Button's -->
+		<btnAdd Caption='Aggiungi'/>
+		<btnRemove Caption='Rimuovi'/>
+		<btnCancel Caption='Annulla'/>
+		<btnOk Caption='Ok'/>
+		<tbLeanMore Caption='Scopri di più su openFormats'/>
+		<!-- Check box -->
+		<cbProtectMesh Caption='Proteggi mesh (impedisci esportazione futura)'/>
+	</openFormatsImportWindow>
+
+	<openFormatsValidatorWindow Caption='Convalida openFormats - $AppName$'>
+		<btnClose Caption='Chiudi'/>
+		<!-- Strings -->
+		<AeroWindow LinesCount='100'>
+			<StringList>
+				<Item Index='0' Value='Alcuni file non sono stati importati, maggiori informazioni di seguito.'/>
+				<!-- Version errors  -->
+				<Item Index='1' Value='%S(Riga %D): Versione risorsa non supportata, attuale: "%S" ma prevista "%D".'/>
+				<Item Index='2' Value='%S(Riga %D): Versione formato non supportata, attuale: "%S" ma prevista "%D".'/>
+				<!-- Common errors -->
+				<Item Index='3' Value='Errore irreversibile: Impossibile inizializzare Direct3D.'/>
+				<Item Index='4' Value='Errore irreversibile: File "%S" non trovato.'/>
+				<Item Index='5' Value='%S(Riga %D): File "%S" non trovato.'/>
+				<Item Index='6' Value='%S(Riga %D): File danneggiato.'/>
+				<Item Index='7' Value='%S(Riga %D): Proprietà "%s" prevista ma trovata "%s".'/>
+				<Item Index='8' Value='%S(Riga %D): Proprietà "%s" non trovata.'/>
+				<Item Index='9' Value='%S(Riga %D): Parametri effettivi insufficienti.'/>
+				<!-- Collision errors -->
+				<Item Index='10' Value='%S(Riga %D): Tipo limite collisione "%S" sconosciuto.'/>
+				<Item Index='11' Value='%S(Riga %D): Collisione troppo grande.'/>
+				<Item Index='12' Value='%S(Riga %D): Collisione danneggiata.'/>
+				<!-- Skeleton errors -->
+				<Item Index='13' Value='%S(Riga %D): Il nome osso è nullo.'/>
+				<!-- Geometry/Graphics/Drawables errors -->
+				<Item Index='14' Value='%S(Riga %D): La mesh è bloccata.'/>
+				<Item Index='15' Value='%S(Riga %D): Indice materiale fuori dai limiti.'/>
+				<Item Index='16' Value='%S(Riga %D): Lo shader non può essere applicato allo skinning.'/>
+				<Item Index='17' Value='%S(Riga %D): Troppe ossa in una geometria, non puoi usare più di 48 ossa.'/>
+
+				<Item Index='18' Value="%S(Riga %D): %S"/>
+
+				<!-- Export/Import -->
+				<Item Index='19' Value='Rapporto importazione openFormats'/>
+				<Item Index='20' Value='Rapporto esportazione openFormats'/>
+				<Item Index='21' Value='Alcuni file non sono stati esportati, maggiori informazioni di seguito.'/>
+
+			</StringList>
+		</AeroWindow>
+	</openFormatsValidatorWindow>
+
+</Translation>
