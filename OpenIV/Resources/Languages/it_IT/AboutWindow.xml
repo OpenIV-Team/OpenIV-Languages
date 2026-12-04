@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
- <Translation>
-	<AboutWindow3 Caption='Riguardo a $AppName$'/>
+<Translation>
+	<AboutWindow3 Caption='Informazioni su $AppName$'/>
 	<RenderUI>
 		<string name="VERSION_LABEL_2">Versione %D.%D (Build %D; Data %S)</string>
 		<string name="VERSION_LABEL_3">Versione %D.%D.%D (Build %D; Data %S)</string>
-		<string name="THE_TEAM">La squadra</string>
+		<string name="THE_TEAM">Il team</string>
 		<string name="THIRD_PARTY">Terze parti</string>
-		<string name="THIRD_PARTY_LINE">Questa applicazione utilizza alcune parti fornite da terzi.</string>
-		<string name="THANKS_TO">Grazie a</string>
+		<string name="THIRD_PARTY_LINE">Questa applicazione utilizza alcune componenti fornite da terze parti.</string>
+		<string name="THANKS_TO">Ringraziamenti</string>
 		<string name="ALPHABETICALLY">(in ordine alfabetico)</string>
-		<string name="SPECIAL_THANKS_TO">Un ringraziamento speciale a</string>
-		<string name="LICENSE_TERMS">Condizioni di licenza del software</string>
-		<string name="LOCALIZATION">Contribuenti alla traduzione</string>
+		<string name="SPECIAL_THANKS_TO">Ringraziamenti speciali a</string>
+		<string name="LICENSE_TERMS">Termini di licenza del software</string>
+		<string name="LOCALIZATION">Contribuenti alla localizzazione</string>
 		<string name="DEBUG_INFO">Informazioni di debug</string>
 		<string name="CLIENT_ID">ID Client (Codice IDentificativo)</string>
 

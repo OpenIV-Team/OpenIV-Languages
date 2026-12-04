@@ -4,8 +4,8 @@
 	<RenderUI>
 		<string name="TITLE">$RageGAME_SHORT$ - Gestore ASI</string>
 
-		<string name="RPF_NOTE">Devono essere installati l'ASI Loader e $ModsFolderAsi$ plugin per $RageGAME_SHORT$, altrimenti il ​​gioco non caricherà l'archivio RPF modificato.</string>
-		<string name="ONLINE_NOTE">Non giocare a $RageGAME_MP$ con RPF modificati o verrai bannato.</string>
+		<string name="RPF_NOTE">È necessario installare ASI Loader e il plugin $ModsFolderAsi$ per il proprio $RageGAME_SHORT$; in caso contrario, il gioco non caricherà gli archivi RPF modificati.</string>
+		<string name="ONLINE_NOTE">L'utilizzo di modifiche in $RageGAME_MP$ non è supportato e potrebbe comportare il ban dai contenuti online.</string>
 
 		<string name="INSTALL">Installa</string>
 		<string name="UPDATE">Aggiorna</string>
@@ -31,9 +31,6 @@
 		<string name="UNINSTALL_FAILED">Disinstallazione fallita</string>
 		<string name="UNINSTALL_FAILED_TEXT">La disisntallazione non è riuscita, riprova riavviando $AppName$.</string>
 
-
-
-		
 		<string name="MODS_FOLDER_TITLE">Creare la cartella $ModsFolder$?</string>
 		<string name="MODS_FOLDER_TEXT">La cartella $ModsFolder$ ti consente di mantenere tutti i tuoi file di gioco originali al sicuro e di avere un modo più semplice con un clic di passare tra i file modificati e quelli originali.</string>
 		<string name="MODS_FOLDER_EDIT_NOTIFICATION">Mostra notifica durante la modifica dell'archivio all'esterno della cartella $ModsFolder$</string>
