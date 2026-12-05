@@ -1,15 +1,32 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Translation>
-	<HashGeneratorWindow Caption='Generatore Hash - $AppName$'>
-		<!-- Label's -->
-		<lbOutputFormat Caption='Formato di uscita (output):' />
-		<!-- Button's -->
-		<btnLoadFromFile Caption='Carica da file' />
-		<btnGenerate Caption='Genera' />
-		<btnSaveToFile Caption='Salva su file' />
-		<cbCaseSensitive Caption='Distinzione Maiuscole/minuscole' />
-		<!-- Panel's -->
-		<pnlLeft Caption='Ingresso (Input):' />
-		<pnlRight Caption='Uscita (Output):' />    
+	<HashGeneratorWindow Caption='Generatore di hash - $AppName$'>
+		<lbHash Caption='Algoritmo di hash:' />
+		<AeroWindow LinesCount='3'>
+			<StringList>
+				<Item Index='0' Value='Predefinito'/>
+				<Item Index='1' Value='Sensibile alle Maiuscole/minuscole'/>
+				<Item Index='2' Value='AWC'/>
+			</StringList>
+		</AeroWindow>
+
+		<lbOutputFormat Caption='Formato di output:' />
+		<cbOutputFormat>
+			<Items>
+				<Item Index="0" Value="Hex - Esadecimale"/>
+				<Item Index="1" Value="Intero senza segno (Unsigned int)"/>
+				<Item Index="2" Value="Intero con segno (Signed int)"/>
+			</Items>
+		</cbOutputFormat>
+
+		<lbOptions Caption='Opzioni:' />
+		<cbAutoGen Caption='Genera durante la digitazione' />
+
+		<pnlLeft Caption='Input:' />
+		<pnlRight Caption='Output:' />
+
+		<btnLoadFromFile Caption='Carica da file' Hint="Carica l'elenco delle stringhe di input da un file (Ctrl + O)" />
+		<btnGenerate Caption='Genera' Hint="Genera gli hash (Ctrl + G)" />
+		<btnSaveToFile Caption='Salva su file' Hint="Salva l'elenco degli hash di output in un file (Ctrl + S)" />
 	</HashGeneratorWindow>
 </Translation>

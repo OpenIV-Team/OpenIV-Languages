@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<Library folder="Cartella" Default='%S File' RSC='%S Risorsa'>
+<?xml version="1.0" encoding="UTF-8"?>
+<Library folder="Cartella" Default='File %S' RSC='Risorsa %S'>
 	<!-- GTA V -->
 	<type Name="Patch (XML)">
 		<ext>patch</ext>
@@ -7,22 +7,22 @@
 	<type Name="Meta (XML)">
 		<ext>meta</ext>
 	</type>
-	<type Name="Data Base">
+	<type Name="Database">
 		<ext>db</ext>
 	</type>
-	<type Name="Script (text)">
+	<type Name="Script (testo)">
 		<ext>sc</ext>
 	</type>
 	<type Name="Scaleform flash">
 		<ext>gfx</ext>
 	</type>
-	<type Name="Contenuto generato dall'utente (JSON)">
+	<type Name="Contenuto generato dagli utenti (JSON)">
 		<ext>ugc</ext>
 	</type>
-	<type Name="Limite di collisione (bound)">
+	<type Name="Limiti collisione">
 		<ext>bnd</ext>
 	</type>
-	<type Name="Metadata (PSO/RSC)">
+	<type Name="Metadati (PSO/RSC)">
 		<ext>pso</ext>
 
 		<ext>ymt</ext>
@@ -35,13 +35,13 @@
 		<ext>cmf</ext>
 		<ext>omf</ext>
 	</type>
-	<type Name="Effetti particellari">
+	<type Name="Effetto particellare">
 		<ext>ypt</ext>
 		<ext>xpt</ext>
 		<ext>cpt</ext>
 		<ext>opt</ext>
 	</type>
-	<type Name="Registro Waypoint">
+	<type Name="Registrazione waypoint">
 		<ext>ywr</ext>
 		<ext>xwr</ext>
 		<ext>cwr</ext>
@@ -56,13 +56,13 @@
 		<ext>cmap</ext>
 		<ext>omap</ext>
 	</type>
-	<type Name="Definition Entries (PSO/RSC)">
+	<type Name="Voci di definizione (PSO/RSC)">
 		<ext>ytyp</ext>
 		<ext>xtyp</ext>
 		<ext>ctyp</ext>
 		<ext>otyp</ext>
 	</type>
-	<type Name="Name table">
+	<type Name="Tabella nomi">
 		<ext>nametable</ext>
 	</type>
 	<type Name="Streaming">
@@ -73,10 +73,10 @@
 		<ext>oiv</ext>
 	</type>
 	<!-- Archives -->
-	<type Name="Rage Package File">
+	<type Name="File pacchetto RAGE">
 		<ext>rpf</ext>
 	</type>
-	<type Name="GTA Image File">
+	<type Name="File immagine GTA">
 		<ext>img</ext>
 	</type>
 	<type Name="Archivio ZIP">
@@ -92,41 +92,41 @@
 	<type Name="Portable Network Graphics">
 		<ext>png</ext>
 	</type>
-	<type Name="Bitmap image">
+	<type Name="Immagine Bitmap">
 		<ext>bmp</ext>
 	</type>
-	<type Name="GIF Image">
+	<type Name="Immagine GIF">
 		<ext>gif</ext>
 	</type>
-	<type Name="JPEG Image">
+	<type Name="Immagine JPEG">
 		<ext>jpeg</ext>
 		<ext>jpg</ext>
 	</type>
-	<type Name="Icon">
+	<type Name="Icona">
 		<ext>ico</ext>
 	</type>
-	<type Name="Truevision TGA Image">
+	<type Name="Immagine Truevision TGA">
 		<ext>tga</ext>
 	</type>
 	<type Name="DirectDraw Surface">
 		<ext>dds</ext>
 	</type>
-	<type Name="Bink Video">
+	<type Name="Video Bink">
 		<ext>bik</ext>
         <ext>bk2</ext>
 	</type>
-	<type Name="Windows Media Audio/Video file">
+	<type Name="File audio/video Windows Media">
 		<ext>wmv</ext>
 		<ext>wma</ext>
 	</type>
-	<type Name="Wave sound">
+	<type Name="Suono Wave">
 		<ext>wav</ext>
 	</type>
-	<type Name="MP4 Video File">
+	<type Name="File video MP4">
 		<ext>mp4</ext>
 	</type>
 	<!-- Web media -->
-	<type Name="HTML file">
+	<type Name="File HTML">
 		<ext>html</ext>
 		<ext>htm</ext>
 	</type>
@@ -134,28 +134,28 @@
 		<ext>swf</ext>
 	</type>
 	<!-- Resources (RAGE) -->
-	<type Name="Script resource">
+	<type Name="Risorsa script">
 		<ext>xsc</ext>
 		<ext>csc</ext>
 		<ext>wsc</ext>
 		<ext>ysc</ext>
 		<ext>osc</ext>
 	</type>
-	<type Name="String table">
+	<type Name="Tabella stringhe">
 		<ext>xst</ext>
 		<ext>cst</ext>
 		<ext>wst</ext>
 		<ext>yst</ext>
 		<ext>ost</ext>
 	</type>
-	<type Name="Texture resource">
+	<type Name="Risorsa texture">
 		<ext>xtx</ext>
 		<ext>ctx</ext>
 		<ext>wtx</ext>
 		<ext>ytx</ext>
 		<ext>otx</ext>
 	</type>
-	<type Name="Action tracks">
+	<type Name="Tracce azione">
 		<ext>xat</ext>
 		<ext>cat</ext>
 		<ext>wat</ext>
@@ -169,14 +169,14 @@
 		<ext>ynm</ext>
 		<ext>onm</ext>
 	</type>
-	<type Name="Sector info">
+	<type Name="Informazioni settore">
 		<ext>xsi</ext>
 		<ext>csi</ext>
 		<ext>wsi</ext>
 		<ext>ysi</ext>
 		<ext>osi</ext>
 	</type>
-	<type Name="Volume data">
+	<type Name="Dati volume">
 		<ext>xvd</ext>
 		<ext>cvd</ext>
 		<ext>wvd</ext>
@@ -211,21 +211,21 @@
 		<ext>ybd</ext>
 		<ext>obd</ext>
 	</type>
-	<type Name="Dizionario 3D">
+	<type Name="Dizionario oggetti disegnabili">
 		<ext>wdd</ext>
 		<ext>xdd</ext>
 		<ext>cdd</ext>
 		<ext>ydd</ext>
 		<ext>odd</ext>
 	</type>
-	<type Name="Oggetto 3D">
+	<type Name="Oggetto disegnabile">
 		<ext>wdr</ext>
 		<ext>xdr</ext>
 		<ext>cdr</ext>
 		<ext>ydr</ext>
 		<ext>odr</ext>
 	</type>
-	<type Name="Oggetto frammentato">
+	<type Name="Oggetto frammento">
 		<ext>wft</ext>
 		<ext>xft</ext>
 		<ext>cft</ext>
@@ -239,7 +239,7 @@
 		<ext>yhm</ext>
 		<ext>ohm</ext>
 	</type>
-	<type Name="Collisioni statiche">
+	<type Name="Collisione statica">
 		<ext>wbn</ext>
 		<ext>xbn</ext>
 		<ext>cbn</ext>
@@ -260,116 +260,116 @@
 		<ext>ybs</ext>
 		<ext>obs</ext>
 	</type>
-	<type Name="Libreria Particellare">
+	<type Name="Libreria effetti particellari">
 		<ext>wpfl</ext>
 		<ext>xpfl</ext>
 		<ext>cpfl</ext>
 		<ext>ypfl</ext>
 		<ext>opfl</ext>
 	</type>
-	<type Name="Registro Veicoli">
+	<type Name="Registrazioni veicoli">
 		<ext>xvr</ext>
 		<ext>cvr</ext>
 		<ext>wvr</ext>
 		<ext>yvr</ext>
 		<ext>ovr</ext>
 	</type>
-	<type Name="Registro Pedoni">
+	<type Name="Registrazioni pedoni">
 		<ext>xpr</ext>
 		<ext>cpr</ext>
 		<ext>wpr</ext>
 		<ext>ypr</ext>
 		<ext>opr</ext>
 	</type>
-	<type Name="Percorso Nodi">
+	<type Name="Nodo percorso">
 		<ext>xnd</ext>
 		<ext>cnd</ext>
 		<ext>wnd</ext>
 		<ext>ynd</ext>
 		<ext>ond</ext>
 	</type>
-	<type Name="Dizionario dei Clip">
+	<type Name="Dizionario clip">
 		<ext>xcd</ext>
 		<ext>ccd</ext>
 		<ext>wcd</ext>
 		<ext>ycd</ext>
 		<ext>ocd</ext>
 	</type>
-	<type Name="Dizionario di espressioni">
+	<type Name="Dizionario espressioni">
 		<ext>xed</ext>
 		<ext>ced</ext>
 		<ext>wed</ext>
 		<ext>yed</ext>
 		<ext>oed</ext>
 	</type>
-	<type Name="Dizionario Blendshapes">
+	<type Name="Dizionario blendshapes">
 		<ext>xsd</ext>
 		<ext>csd</ext>
 		<ext>wsd</ext>
 		<ext>ysd</ext>
 		<ext>osd</ext>
 	</type>
-	<type Name="Dizionario Cloth">
+	<type Name="Dizionario tessuti">
 		<ext>xld</ext>
 		<ext>cld</ext>
 		<ext>wld</ext>
 		<ext>yld</ext>
 		<ext>old</ext>
 	</type>
-	<type Name="Risorse animazioni">
+	<type Name="Risorsa animazione">
 		<ext>wan</ext>
 	</type>
 	<!-- Audio (RAGE) -->
-	<type Name="Contenitore Audio Wave">
+	<type Name="Contenitore wave audio">
 		<ext>awc</ext>
 	</type>
 	<!-- Audio (OpenIV) -->
-	<type Name="Sound Bank">
+	<type Name="Banco suoni">
 		<ext>RAGE_SOUND_BANK</ext>
 	</type>
-	<type Name="Audio File">
+	<type Name="File audio">
 		<ext>RAGE_AUDIO_FILE</ext>
 	</type>
 	<!-- Executables -->
 	<type Name="Applicazione">
 		<ext>exe</ext>
 	</type>
-	<type Name="Executibile (XBOX 360)">
+	<type Name="Eseguibile (XBOX 360)">
 		<ext>xex</ext>
 	</type>
-	<type Name="Libreria a collegamento dinamico (Dynamic-link library DLL)">
+	<type Name="Libreria a collegamento dinamico">
 		<ext>dll</ext>
 	</type>
-	<type Name="ASI Plugin (estensione dell'appicazione)">
+	<type Name="Plugin ASI (Libreria a collegamento dinamico)">
 		<ext>asi</ext>
 	</type>
 	<!-- Misc -->
 	<type Name="Dati binari">
 		<ext>bin</ext>
 	</type>
-	<type Name="Python script">
+	<type Name="Script Python">
 		<ext>py</ext>
 	</type>
-	<type Name="Testo normale">
+	<type Name="Testo semplice">
 		<ext>txt</ext>
 	</type>
 	<type Name="Materiale">
 		<ext>mtl</ext>
 	</type>
-	<type Name="Regole di testo">
+	<type Name="Regole testo">
 		<ext>tr</ext>
 	</type>
-	<type Name="Sottotitoli Cutscene">
+	<type Name="Sottotitoli filmato">
 		<ext>cutsub</ext>
 	</type>
-	<type Name="Parametri di Conversione Texture">
+	<type Name="Parametri conversione texture">
 		<ext>ctp</ext>
 		<ext>tcp</ext>
 	</type>
-	<type Name="Presettaggio Shader(ombreggiatura)">
+	<type Name="Preimpostazione shader">
 		<ext>sps</ext>
 	</type>
-	<type Name="Tavola di testo GTA">
+	<type Name="Tabella testi GTA">
 		<ext>gxt</ext>
 		<ext>gxt2</ext>
 	</type>
@@ -382,71 +382,71 @@
 	<type Name="Script compilato">
 		<ext>sco</ext>
 	</type>
-	<type Name="Voci di definizione dell'oggetto">
+	<type Name="Voci definizione oggetti">
 		<ext>ide</ext>
 	</type>
-	<type Name="Elenchi collocazione degli oggetti">
+	<type Name="Elenchi posizionamento oggetti">
 		<ext>ipl</ext>
 	</type>
-	<type Name="Registrazioni automobile">
+	<type Name="Registrazioni veicoli">
 		<ext>rrr</ext>
 	</type>
-	<type Name="Data">
+	<type Name="Dati">
 		<ext>dat</ext>
 		<ext>datnew</ext>
 	</type>
-	<type Name="CUT scene">
+	<type Name="Filmato CUT">
 		<ext>cut</ext>
 	</type>
-	<type Name="Elenchi di collocazione eXtended">
+	<type Name="Elenchi posizionamento estesi">
 		<ext>xpl</ext>
 		<ext>wpl</ext>
 	</type>
-	<type Name="List">
+	<type Name="Elenco">
 		<ext>list</ext>
 		<ext>xlist</ext>
 		<ext>lst</ext>
 	</type>
-	<type Name="valori separati da virgola (Comma Separated Values)">
+	<type Name="Valori separati da virgola">
 		<ext>csv</ext>
 	</type>
-	<type Name="Lista Microsoft Office Excel 97-2003">
+	<type Name="Elenco Microsoft Office Excel 97-2003">
 		<ext>xls</ext>
 	</type>
-	<type Name="GTAIV Clip">
+	<type Name="Clip GTAIV">
 		<ext>cli</ext>
 	</type>
-	<type Name="Pacchetto file hash GTAIV">
+	<type Name="File pacchetto hash GTAIV">
 		<ext>pak</ext>
 	</type>
-	<type Name="Config(configurazione)">
+	<type Name="Configurazione">
 		<ext>cfg</ext>
 	</type>
-	<type Name="GTAIV Clip Thumbs image(minitura immagine)">
+	<type Name="Immagine anteprima clip GTAIV">
 		<ext>tag</ext>
 	</type>
 	<type Name="Animazione">
 		<ext>anim</ext>
 	</type>
-	<type Name="percorsi">
+	<type Name="Percorsi">
 		<ext>nod</ext>
 	</type>
-	<type Name="Informazioni di combattimento">
+	<type Name="Informazioni combattimento">
 		<ext>cmb</ext>
 	</type>
 	<type Name="Informazioni pedoni">
 		<ext>ped</ext>
 	</type>
-	<type Name="Zone">
+	<type Name="Zona">
 		<ext>zon</ext>
 	</type>
-	<type Name="Compiled shader(ombreggiature compilate)">
+	<type Name="Shader compilato">
 		<ext>fxc</ext>
 	</type>
-	<type Name="Compiled shader (ombreggiature compliate per cell/ps3)">
+	<type Name="Shader compilato (cell/ps3)">
 		<ext>cgx</ext>
 	</type>
-	<type Name="Audio Metadata">
+	<type Name="Metadati audio">
 		<ext>DAT4</ext>
 		<ext>DAT5</ext>
 		<ext>DAT6</ext>
@@ -501,23 +501,23 @@
 		<name>config/dlc_2_game.dat</name>
 		<name>config/dlc_2_curves.dat</name>
 	</type>
-	<type Name="File Batch">
+	<type Name="File batch">
 		<ext>bat</ext>
 	</type>
-	<type Name="Script di comando di Windows">
+	<type Name="Script comando Windows">
 		<ext>cmd</ext>
 	</type>
 	<type Name="Espressioni">
 		<ext>expr</ext>
 	</type>
-	<type Name="Tune">
+	<type Name="Calibrazione">
 		<ext>tune</ext>
 	</type>
-	<type Name="Immagine FX">
+	<type Name="Effetti immagine">
 		<ext>ifx</ext>
 	</type>
 	<!-- Steam -->
-	<type Name="File Script Steam">
+	<type Name="File script Steam">
 		<ext>vdf</ext>
 	</type>
 </Library>
